@@ -1,0 +1,58 @@
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 11 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Chaitanya\AppData\Local\Temp\testng-eclipse--1901241097\testng-customsuite.xml
+
+2025-08-31 21:13:10 INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 9 ms.
+2025-08-31 21:13:10 INFO  tutorials.ninja.register.TC_RF_001_Added_Detailed_Logging - Setting up WebDriver and launching browser
+2025-08-31 21:13:10 INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 139.0.7258.154 (resolved driver for Chrome 139)
+2025-08-31 21:13:10 INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Chaitanya\.cache\selenium\chromedriver\win64\139.0.7258.154\chromedriver.exe
+2025-08-31 21:13:15 INFO  tutorials.ninja.register.TC_RF_001_Added_Detailed_Logging - Navigated to TutorialsNinja demo site
+2025-08-31 21:13:15 INFO  tutorials.ninja.register.TC_RF_001_Added_Detailed_Logging - Starting registration test
+2025-08-31 21:13:15 DEBUG tutorials.ninja.register.TC_RF_001_Added_Detailed_Logging - Clicked on 'My Account'
+2025-08-31 21:13:16 DEBUG tutorials.ninja.register.TC_RF_001_Added_Detailed_Logging - Clicked on 'Register'
+2025-08-31 21:13:16 DEBUG tutorials.ninja.register.TC_RF_001_Added_Detailed_Logging - Entered First Name
+2025-08-31 21:13:16 DEBUG tutorials.ninja.register.TC_RF_001_Added_Detailed_Logging - Entered Last Name
+2025-08-31 21:13:16 DEBUG tutorials.ninja.register.TC_RF_001_Added_Detailed_Logging - Entered Email: chaitanya1756654996383@gmail.com
+2025-08-31 21:13:16 DEBUG tutorials.ninja.register.TC_RF_001_Added_Detailed_Logging - Entered Telephone
+2025-08-31 21:13:16 DEBUG tutorials.ninja.register.TC_RF_001_Added_Detailed_Logging - Entered and confirmed password
+2025-08-31 21:13:16 DEBUG tutorials.ninja.register.TC_RF_001_Added_Detailed_Logging - Selected newsletter subscription
+2025-08-31 21:13:16 DEBUG tutorials.ninja.register.TC_RF_001_Added_Detailed_Logging - Agreed to terms
+2025-08-31 21:13:17 INFO  tutorials.ninja.register.TC_RF_001_Added_Detailed_Logging - Submitted registration form
+2025-08-31 21:13:17 INFO  tutorials.ninja.register.TC_RF_001_Added_Detailed_Logging - Confirmation message found
+2025-08-31 21:13:17 INFO  tutorials.ninja.register.TC_RF_001_Added_Detailed_Logging - ✅ Test Passed: Account successfully created
+2025-08-31 21:13:17 INFO  tutorials.ninja.register.TC_RF_001_Added_Detailed_Logging - Closing browser
+2025-08-31 21:13:18 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@29149030: 91 ms
+2025-08-31 21:13:18 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@173a6728: 2 ms
+2025-08-31 21:13:18 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@753aca85: 9 ms
+2025-08-31 21:13:18 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@64db4967: 6 ms
+2025-08-31 21:13:18 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@57272109: 6 ms
+2025-08-31 21:13:18 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@59696551: 0 ms
